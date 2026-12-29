@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f2b">
+<meta name="description" content="NAFTA EDU-TECH — Integrated Digital Ecosystem untuk pendidikan, AI, kreativitas, dan transformasi digital institusi.">
+<title>NAFTA EDU-TECH | Integrated Digital Ecosystem</title>
+<style>
+:root{--ink:#142b29;--muted:#657875;--green:#174b43;--green2:#24695d;--mint:#dff2eb;--lime:#c7ed83;--paper:#f6f8f5;--white:#fff;--line:#e3ebe6;--gold:#d7a94d;--shadow:0 18px 50px rgba(18,54,47,.09);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(246,248,245,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(220,231,224,.8)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.02em}.brandmark{width:42px;height:42px;border-radius:14px;background:var(--green);color:var(--lime);display:grid;place-items:center;font-weight:900;font-size:17px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.17em;font-weight:700}.links{display:flex;align-items:center;gap:25px;color:#526661;font-size:13px;font-weight:650}.links a:hover{color:var(--green2)}.navcta,.btn{border:0;border-radius:999px;padding:12px 19px;background:var(--green);color:#fff;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.navcta:hover,.btn:hover{background:var(--green2);transform:translateY(-1px)}.menu{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;color:var(--ink)}
+.hero{padding:76px 0 62px;background:radial-gradient(circle at 85% 15%,#d9eee4 0,transparent 32%),linear-gradient(130deg,#f8faf7,#edf5ef);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:54px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green2);font-size:11px;letter-spacing:.17em;font-weight:850;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--gold)}h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.055em;margin:20px 0 22px;max-width:700px}h1 span{color:var(--green2)}.lead{font-size:17px;color:#60736e;max-width:590px;line-height:1.8}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn.secondary{background:#fff;color:var(--green);border:1px solid #dce8df}.hero-note{font-size:12px;color:#71817c;margin-top:18px}.visual{position:relative;min-height:390px;border-radius:30px;background:var(--green);padding:28px;color:#fff;box-shadow:var(--shadow);overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid rgba(218,244,225,.18);border-radius:50%;width:350px;height:350px;right:-115px;top:-130px}.visual:after{width:250px;height:250px;right:-65px;top:-80px}.visual-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}.pill{font-size:10px;padding:6px 10px;border:1px solid rgba(255,255,255,.24);border-radius:99px;color:#d8f2e4}.orb{width:190px;height:190px;margin:28px auto 20px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#bde98d,#5a9c7b 55%,#246054 75%);box-shadow:0 0 0 18px rgba(212,241,220,.06),0 0 0 38px rgba(212,241,220,.035);font-size:64px}.visual-caption{text-align:center;position:relative;z-index:1}.visual-caption strong{font-size:19px;display:block}.visual-caption span{color:#c1dcd0;font-size:12px}.float-card{position:absolute;z-index:2;background:#fff;color:var(--ink);padding:12px 15px;border-radius:15px;box-shadow:var(--shadow);font-size:11px}.float-card b{display:block;font-size:17px;color:var(--green)}.float-one{left:-16px;bottom:52px}.float-two{right:-12px;top:112px}
+.section{padding:82px 0}.section.white{background:#fff}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}.kicker{font-size:11px;letter-spacing:.16em;color:var(--green2);font-weight:850;text-transform:uppercase}.section h2{font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-.04em;margin:10px 0 0}.section-head p{max-width:420px;color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{background:#fff;border:1px solid var(--line);border-radius:19px;padding:22px}.stat .icon{width:40px;height:40px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:19px}.stat strong{display:block;font-size:30px;letter-spacing:-.04em;margin:16px 0 2px}.stat span{font-size:12px;color:var(--muted)}.data-note{margin-top:16px;padding:14px 17px;border-radius:14px;background:#fff8e9;border:1px solid #f1e4c5;color:#80652d;font-size:12px}
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.program{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;transition:.22s;display:flex;flex-direction:column;min-height:255px}.program:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6ddd0}.program .code{font-size:10px;letter-spacing:.15em;color:var(--green2);font-weight:850}.program .picon{font-size:27px;margin:17px 0 8px}.program h3{margin:0 0 9px;font-size:19px;line-height:1.25}.program p{margin:0;color:var(--muted);font-size:13px;flex:1}.more{display:inline-flex;align-items:center;gap:8px;color:var(--green2);font-size:12px;font-weight:800;margin-top:20px}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}.feature-panel{background:#eaf3ed;border-radius:26px;padding:30px;min-height:300px;position:relative;overflow:hidden}.feature-panel h3{font-size:27px;line-height:1.2;margin:14px 0}.feature-panel p{color:#60736e;max-width:400px}.feature-graphic{position:absolute;right:24px;bottom:-35px;font-size:150px;opacity:.18}.feature-list{display:grid;gap:16px}.feature-item{display:flex;gap:14px}.check{width:34px;height:34px;flex:0 0 34px;border-radius:11px;background:var(--mint);color:var(--green);display:grid;place-items:center;font-weight:900}.feature-item b{display:block;margin-bottom:3px}.feature-item span{font-size:13px;color:var(--muted)}
+.method{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px 14px}.step em{font-style:normal;color:var(--green2);font-size:10px;font-weight:900;letter-spacing:.1em}.step b{display:block;margin:8px 0 4px}.step span{font-size:11px;color:var(--muted)}
+.cta{background:var(--green);color:#fff;border-radius:28px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:34px;line-height:1.15;margin:0 0 10px;letter-spacing:-.04em}.cta p{margin:0;color:#c4d9d0;max-width:570px}.cta .btn{background:var(--lime);color:#173a32;white-space:nowrap}
+footer{background:#102823;color:#d7e5df;padding:45px 0 25px}.footgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footgrid p,.footgrid a{color:#a9c0b6;font-size:12px}.footgrid h4{margin:0 0 12px}.footlinks{display:grid;gap:8px}.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;color:#8ca79b;font-size:11px;display:flex;justify-content:space-between;gap:20px}
+.modal{position:fixed;inset:0;background:rgba(7,26,22,.62);z-index:40;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{background:#fff;border-radius:22px;padding:28px;max-width:560px;width:100%;max-height:85vh;overflow:auto;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;gap:20px}.close{border:0;background:#edf3ef;border-radius:50%;width:34px;height:34px}.modal-box h3{font-size:25px;margin:8px 0}.modal-box p{color:var(--muted);font-size:14px}.tag{display:inline-block;background:var(--mint);color:var(--green);padding:5px 9px;border-radius:99px;font-size:10px;font-weight:800}
+@media(max-width:850px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#f6f8f5;padding:20px;width:100%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.show{display:flex}.menu{display:block}.navcta{display:none}.hero-grid{grid-template-columns:1fr;gap:35px}.visual{max-width:550px;width:100%;margin:auto}.stats{grid-template-columns:repeat(2,1fr)}.program-grid{grid-template-columns:repeat(2,1fr)}.method{grid-template-columns:repeat(3,1fr)}.section-head{display:block}.section-head p{margin-top:14px}.feature-grid{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.links{top:66px}.hero{padding:55px 0 45px}h1{font-size:43px}.lead{font-size:15px}.visual{min-height:350px;padding:20px}.orb{width:155px;height:155px;font-size:52px}.float-one{left:0;bottom:36px}.float-two{right:0;top:100px}.section{padding:62px 0}.stats{gap:9px}.stat{padding:15px}.stat strong{font-size:25px}.program-grid{grid-template-columns:1fr}.program{min-height:220px}.method{grid-template-columns:repeat(2,1fr)}.cta{padding:28px;display:block}.cta .btn{margin-top:22px}.footgrid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brandmark">N</span><span>NAFTA EDU-TECH<small>INTEGRATED DIGITAL ECOSYSTEM</small></span></a>
+<nav class="links" id="navlinks"><a href="#tentang">Tentang</a><a href="#program">Program</a><a href="#fingerprint">Fingerprint</a><a href="#metode">Metode</a><a href="#kontak">Kontak</a></nav>
+<a class="navcta" href="#kontak">Konsultasi program ↗</a><button class="menu" id="menubtn" aria-label="Buka menu">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Technology · Education · Transformation</div>
+<h1>Membangun masa depan belajar <span>bersama teknologi.</span></h1>
+<p class="lead">NAFTA EDU-TECH menghadirkan program pembelajaran, kreativitas digital, dan pendampingan transformasi teknologi untuk pendidik, peserta didik, sekolah, serta institusi.</p>
+<div class="actions"><a class="btn" href="#program">Jelajahi program <span>→</span></a><a class="btn secondary" href="#tentang">Kenali NAFTA</a></div>
+<div class="hero-note">Satu ekosistem. Beragam program. Pembelajaran yang berorientasi pada karya.</div></div>
+<div class="visual"><div class="visual-top"><b>NAFTA / DIGITAL LEARNING</b><span class="pill">ONE ECOSYSTEM</span></div><div class="orb">✳</div><div class="visual-caption"><strong>Learn · Create · Transform</strong><span>Technology-enabled learning for real impact</span></div><div class="float-card float-one"><b>6 Program</b>Program terstruktur P01–P06</div><div class="float-card float-two"><b>Practice First</b>Belajar melalui praktik</div></div>
+</div></section>
+<section class="section white" id="tentang"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Tentang kami</div><h2>Teknologi yang dipahami.<br>Kompetensi yang dibangun.</h2></div><p>Kami menghubungkan pemahaman teknologi dengan pengalaman praktik, hasil kerja, pemeriksaan kualitas, dan penerapan dalam konteks nyata.</p></div>
+<div class="feature-grid"><div class="feature-panel"><span class="tag">NAFTA EDU-TECH</span><h3>Belajar bukan hanya mengetahui. Tetapi mampu menghasilkan.</h3><p>Program dirancang agar peserta memahami konsep, mengamati demonstrasi, mencoba, membuat karya, meninjau hasil, dan menerapkannya.</p><div class="feature-graphic">✳</div></div>
+<div class="feature-list">
+<div class="feature-item"><div class="check">✓</div><div><b>Accessible Learning</b><span>Materi disampaikan melalui penjelasan, visual, instruksi tertulis, dan praktik.</span></div></div>
+<div class="feature-item"><div class="check">✓</div><div><b>Learning by Doing</b><span>Praktik menjadi bagian utama dari proses pembelajaran.</span></div></div>
+<div class="feature-item"><div class="check">✓</div><div><b>Guided to Independent</b><span>Peserta dibimbing secara bertahap menuju kemandirian.</span></div></div>
+<div class="feature-item"><div class="check">✓</div><div><b>Responsible Technology</b><span>Akurasi, privasi, hak cipta, keamanan, dan kesesuaian usia diperhatikan.</span></div></div>
+</div></div></div></section>
+<section class="section" id="program"><div class="wrap"><div class="section-head"><div><div class="kicker">Program kami</div><h2>Solusi untuk kebutuhan<br>belajar dan institusi.</h2></div><p>Enam program utama NAFTA EDU-TECH dengan fokus dan keluaran yang disesuaikan dengan kebutuhan peserta maupun mitra.</p></div>
+<div class="program-grid" id="programGrid">
+<article class="program"><span class="code">PROGRAM 01</span><div class="picon">🧠</div><h3>AI Literacy for Educators</h3><p>Mengembangkan kompetensi dasar AI, prompting, perencanaan pembelajaran, asesmen, dan etika penggunaan AI.</p><a class="more" href="#" data-program="0">Lihat detail ↗</a></article>
+<article class="program"><span class="code">PROGRAM 02</span><div class="picon">🎬</div><h3>AI Video & Creative Learning</h3><p>Mengembangkan naskah, storyboard, aset kreatif, proses editing, dan quality assurance video pembelajaran.</p><a class="more" href="#" data-program="1">Lihat detail ↗</a></article>
+<article class="program"><span class="code">PROGRAM 03</span><div class="picon">📱</div><h3>School Digital Media Studio</h3><p>Membangun workflow tim media sekolah, kalender konten, template produksi, dan proses persetujuan.</p><a class="more" href="#" data-program="2">Lihat detail ↗</a></article>
+<article class="program"><span class="code">PROGRAM 04</span><div class="picon">🏫</div><h3>AI Integrated School</h3><p>Mendampingi sekolah melakukan assessment, tata kelola, perencanaan implementasi, dan monitoring AI.</p><a class="more" href="#" data-program="3">Lihat detail ↗</a></article>
+<article class="program"><span class="code">PROGRAM 05</span><div class="picon">🌱</div><h3>Student & Educator Development</h3><p>Mendorong pengembangan peserta didik dan pendidik melalui proyek kolaboratif serta portofolio.</p><a class="more" href="#" data-program="4">Lihat detail ↗</a></article>
+<article class="program"><span class="code">PROGRAM 06</span><div class="picon">🤝</div><h3>Institutional Partnership</h3><p>Mengembangkan kolaborasi institusi melalui analisis kebutuhan, kalender kegiatan, pelaksanaan, dan evaluasi.</p><a class="more" href="#" data-program="5">Lihat detail ↗</a></article>
+</div></div></section>
+<section class="section white" id="fingerprint"><div class="wrap"><div class="section-head"><div><div class="kicker">Program khusus</div><h2>NAFTA Fingerprint<br>Talent Analysis.</h2></div><p>Halaman informasi layanan analisa sidik jari dalam ekosistem NAFTA. Statistik operasional ditampilkan setelah sumber data terverifikasi dan integrasi diaktifkan.</p></div>
+<div class="feature-grid"><div class="feature-panel"><span class="tag">FINGERPRINT ANALYSIS</span><h3>Informasi layanan dan pemantauan perkembangan klien.</h3><p>Area ini disiapkan untuk informasi layanan, jaringan outlet, analisa online, master agen, serta ringkasan pertumbuhan dan histori.</p><div class="feature-graphic">◎</div></div>
+<div><div class="stats" id="aftaStats" aria-live="polite">
+<div class="stat"><div class="icon">👥</div><strong data-stat="clients">48.507</strong><span>Total klien</span></div>
+<div class="stat"><div class="icon">📍</div><strong data-stat="outlets">41</strong><span>Outlet</span></div>
+<div class="stat"><div class="icon">🌐</div><strong data-stat="online_analysis">9</strong><span>Analisa online</span></div>
+<div class="stat"><div class="icon">✦</div><strong data-stat="master_agents">5</strong><span>Master agen</span></div>
+</div><div class="data-note" id="aftaDataNote">Statistik bersumber dari halaman publik AFTA Indonesia. Memuat data terbaru yang berhasil disinkronkan. <a href="https://aftaindonesia.com/" target="_blank" rel="noopener">Lihat sumber ↗</a> <span id="aftaUpdated"></span>. Traffic pengunjung NAFTA menggunakan analytics tersendiri.</div></div></div></div></section>
+<section class="section" id="metode"><div class="wrap"><div class="section-head"><div><div class="kicker">Metode pembelajaran</div><h2>Dari memahami hingga<br>menerapkan.</h2></div><p>Siklus pembelajaran NAFTA membantu peserta bergerak dari konsep menuju karya dan penerapan.</p></div>
+<div class="method">
+<div class="step"><em>01</em><b>Understand</b><span>Memahami konsep dan tujuan.</span></div><div class="step"><em>02</em><b>Observe</b><span>Mengamati demonstrasi trainer.</span></div><div class="step"><em>03</em><b>Practice</b><span>Mencoba mengikuti instruksi.</span></div><div class="step"><em>04</em><b>Create</b><span>Menghasilkan karya atau output.</span></div><div class="step"><em>05</em><b>Review</b><span>Memeriksa dan memperbaiki hasil.</span></div><div class="step"><em>06</em><b>Apply</b><span>Menerapkan dalam konteks nyata.</span></div>
+</div></div></section>
+<section class="section white" id="kontak"><div class="wrap"><div class="cta"><div><h2>Mari rancang program<br>yang sesuai kebutuhan Anda.</h2><p>Diskusikan kebutuhan pelatihan, pengembangan pendidik, produksi media pembelajaran, atau kolaborasi institusi bersama NAFTA EDU-TECH.</p></div><a class="btn" href="mailto:hello@nafta-edutech.example?subject=Konsultasi%20Program%20NAFTA">Hubungi NAFTA ↗</a></div></div></section>
+</main>
+<footer><div class="wrap"><div class="footgrid"><div><a class="brand" href="#home"><span class="brandmark">N</span><span>NAFTA EDU-TECH<small>INTEGRATED DIGITAL ECOSYSTEM</small></span></a><p>Ekosistem pembelajaran dan solusi digital untuk pendidik, peserta didik, sekolah, dan institusi.</p></div><div><h4>Navigasi</h4><div class="footlinks"><a href="#tentang">Tentang NAFTA</a><a href="#program">Program</a><a href="#fingerprint">Fingerprint Analysis</a><a href="#metode">Metode</a></div></div><div><h4>Informasi</h4><div class="footlinks"><a href="#kontak">Konsultasi program</a><a href="#program">Kemitraan institusi</a><a href="#home">Kembali ke atas ↑</a></div></div></div><div class="copyright">© <span id="year"></span> NAFTA EDU-TECH. All rights reserved.<span>Single-file web app · HTML / CSS / JavaScript</span></div></div></footer>
+<div class="modal" id="programModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><div class="modal-head"><span class="tag" id="modalCode">PROGRAM</span><button class="close" id="closeModal" aria-label="Tutup">✕</button></div><h3 id="modalTitle"></h3><p id="modalDesc"></p><b>Contoh keluaran program</b><p id="modalOutput"></p><a class="btn" href="#kontak" id="modalContact">Diskusikan program ↗</a></div></div>
+<script>
+const programs=[
+{code:"P01",title:"AI Literacy for Educators",desc:"Mengembangkan kompetensi AI dasar, prompting, perencanaan pembelajaran, asesmen, dan etika penggunaan AI. Peserta belajar menggunakan AI secara kritis dan bertanggung jawab untuk mendukung proses pendidikan.",output:"Rancangan pembelajaran sederhana berbantuan AI dan lesson plan yang diperiksa."},
+{code:"P02",title:"AI Video & Creative Learning",desc:"Mendampingi peserta menyusun naskah, storyboard, aset visual/audio, editing, serta pemeriksaan kualitas untuk menghasilkan video pembelajaran.",output:"Video pembelajaran singkat beserta naskah, storyboard, aset, dan checklist QA."},
+{code:"P03",title:"School Digital Media Studio",desc:"Membangun alur kerja produksi media sekolah yang terencana, konsisten, dan dapat dikelola oleh tim.",output:"Prototipe studio media, kalender konten, template, dan alur persetujuan."},
+{code:"P04",title:"AI Integrated School",desc:"Mendampingi institusi memetakan peluang AI, kebutuhan, tata kelola, prioritas implementasi, dan proses monitoring.",output:"Assessment awal dan roadmap implementasi AI sekolah."},
+{code:"P05",title:"Student & Educator Development",desc:"Mengembangkan kompetensi peserta didik dan pendidik melalui pengalaman proyek kolaboratif, refleksi, dan pengembangan portofolio.",output:"Proyek pembelajaran dan portofolio sesuai usia serta sasaran."},
+{code:"P06",title:"Institutional Partnership",desc:"Membangun kolaborasi berkelanjutan melalui analisis kebutuhan, perencanaan kalender, pelaksanaan kegiatan, dan review bersama mitra.",output:"Draft rencana kolaborasi, kalender kegiatan, dan laporan program."}
+];
+const modal=document.getElementById("programModal");
+document.querySelectorAll("[data-program]").forEach(link=>link.addEventListener("click",e=>{e.preventDefault();const p=programs[Number(link.dataset.program)];document.getElementById("modalCode").textContent=p.code;document.getElementById("modalTitle").textContent=p.title;document.getElementById("modalDesc").textContent=p.desc;document.getElementById("modalOutput").textContent=p.output;modal.classList.add("open")}));
+document.getElementById("closeModal").addEventListener("click",()=>modal.classList.remove("open"));
+modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open")});
+document.getElementById("modalContact").addEventListener("click",()=>modal.classList.remove("open"));
+document.getElementById("menubtn").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("show"));
+document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("show")));
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+// Statistik publik AFTA disinkronkan oleh GitHub Actions ke data/afta-stats.json.
+// Fallback di HTML menjaga halaman tetap menampilkan snapshot terakhir saat offline.
+(async function loadAftaStats(){
+  const note=document.getElementById("aftaDataNote");
+  const updated=document.getElementById("aftaUpdated");
+  try{
+    const response=await fetch("./data/afta-stats.json?t="+Date.now(),{cache:"no-store"});
+    if(!response.ok) throw new Error("File statistik belum tersedia");
+    const data=await response.json();
+    const keys=["clients","outlets","online_analysis","master_agents"];
+    keys.forEach(key=>{
+      const el=document.querySelector('[data-stat="'+key+'"]');
+      if(el && Number.isFinite(Number(data[key]))) el.textContent=Number(data[key]).toLocaleString("id-ID");
+    });
+    if(data.updated_at){
+      const d=new Date(data.updated_at);
+      updated.textContent=" • Diperbarui: "+d.toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"})+" WIB";
+    }
+    if(data.source) note.querySelector("a").href=data.source;
+    if(data.status==="ok") note.dataset.state="live";
+  }catch(error){
+    updated.textContent=" • Menampilkan snapshot terakhir yang tersedia.";
+  }
+})();
+
+</script>
+</body></html>
